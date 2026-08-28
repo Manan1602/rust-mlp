@@ -13,7 +13,7 @@ impl Layer for Sigmoid{
 
     fn backward(&mut self, output_error: Array2<f32>, learning_rate: f32) -> Array2<f32>{
         let output = self.forward(output_error.clone());
-        let input_error = output * (1.0 - output) * output_error;
+        let input_error = output.clone() * (1.0 - output.clone()) * output_error;
         input_error
     }
 }

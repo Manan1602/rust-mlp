@@ -71,7 +71,7 @@ fn main(){
         let error = &expected_output - &output;
         
         println!("error {:?}", error);
-        mlp.backward(error, 0.00004);
+        mlp.backward(error, 0.05);
         println!("------------------------------------");
     }
 

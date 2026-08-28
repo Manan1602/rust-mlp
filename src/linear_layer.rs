@@ -17,10 +17,6 @@ impl LinearLayer1d {
 
 impl Layer for LinearLayer1d{
 
-    fn print_weights(&self){
-        println!("{:?}", self.weights);
-    }
-
     fn forward(&mut self, input:Array2<f32>) -> Array2<f32>{
         self.input = Some(input);
         let output = self.weights.dot(self.input.as_ref().unwrap());
